@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">GameVault</string>
+    <string name="hero_badge">COMMUNITY ACCESS • 12 ACCOUNTS</string>
+    <string name="hero_title">Steam Account Vault</string>
+    <string name="hero_subtitle">Complete 48 watches per account to unlock credentials</string>
+    <string name="watch_rule_title">48 Watch Required</string>
+    <string name="watch_rule_bilingual">48 वॉच करो (48 Watch karo) — इस Steam अकाउंट की ID और Password अनलॉक करने के लिए 48 वॉच पूरा करें।</string>
+    <string name="status_unlocked">UNLOCKED</string>
+    <string name="status_in_progress">IN PROGRESS</string>
+    <string name="status_locked">LOCKED • 48 WATCH</string>
+    <string name="btn_unlock_credentials">Unlock Credentials</string>
+    <string name="btn_continue_watch">Continue 48 Watch</string>
+    <string name="btn_view_credentials">View ID &amp; Password</string>
+    <string name="btn_watch_ad_plus_one">Watch Ad / Count (+1)</string>
+    <string name="btn_copy_id">Copy ID</string>
+    <string name="btn_copy_password">Copy Password</string>
+    <string name="copied_id_toast">Account ID copied to clipboard</string>
+    <string name="copied_password_toast">Password copied to clipboard</string>
+    <string name="credentials_locked_title">Credentials Locked</string>
+    <string name="credentials_unlocked_title">Credentials Unlocked!</string>
+    <string name="disclaimer_title">Community &amp; Safety Disclaimer</string>
+    <string name="disclaimer_body">Disclaimer: All Steam accounts listed here are shared strictly for community and testing purposes. Account availability and passwords on Steam may change at any time. Users must follow Steam Subscriber Agreement guidelines, never abuse shared accounts, and enable Steam Guard responsibly on their personal accounts.</string>
+    <string name="ad_watching_title">Sponsored Ad Playing</string>
+    <string name="ad_claim_reward">Claim +1 Watch Credit</string>
+    <string name="ad_skip_close">Close Ad</string>
+    <string name="reset_progress_label">Reset Progress</string>
+</resources>

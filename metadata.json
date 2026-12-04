@@ -1,0 +1,6 @@
+{
+  "name": "GameVault",
+  "description": "Community gaming account vault featuring 12 Steam accounts, 48-Watch unlock progress, and interactive ad slots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
